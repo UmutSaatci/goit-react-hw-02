@@ -1,0 +1,96 @@
+body {
+  margin: 0;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f8f9fa;
+  color: #212529;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+/* Uygulama Ana Kartı */
+#root {
+  background: #ffffff;
+  padding: 2.5rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+  max-width: 400px;
+  width: 100%;
+}
+
+/* Başlık ve Açıklama Alanı (Description) */
+h1 {
+  font-size: 1.8rem;
+  margin-bottom: 0.5rem;
+  color: #1a1a1a;
+}
+
+p {
+  color: #6c757d;
+  font-size: 0.95rem;
+  margin-bottom: 1.5rem;
+}
+
+/* Buton Grubu (Options) */
+div:has(button) {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 2rem;
+  flex-wrap: wrap;
+}
+
+/* Geri Bildirim Butonları */
+button {
+  flex: 1;
+  padding: 10px 16px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  text-transform: capitalize; /* Baş harfleri büyük yapar */
+  border: 1px solid #dee2e6;
+  border-radius: 6px;
+  background-color: #ffffff;
+  cursor: pointer;
+  transition: all 0.2s ease-in-out;
+}
+
+button:hover {
+  background-color: #f1f3f5;
+  border-color: #ced4da;
+  transform: translateY(-1px);
+}
+
+/* Reset Butonu Özel Tasarımı */
+button:contains("Reset"),
+button:last-child:not(:nth-child(-n + 3)) {
+  background-color: #dc3545;
+  color: white;
+  border: none;
+}
+
+button:contains("Reset"):hover,
+button:last-child:not(:nth-child(-n + 3)):hover {
+  background-color: #bd2130;
+}
+
+/* İstatistik Alanı (Feedback) */
+div:has(> p) {
+  border-top: 1px solid #edf2f7;
+  padding-top: 1.5rem;
+}
+
+/* İstatistik Satırları */
+div:has(> p) p {
+  display: flex;
+  justify-content: space-between;
+  margin: 0.5rem 0;
+  color: #495057;
+  font-weight: 500;
+  font-size: 1rem;
+}
+
+/* Toplam ve Yüzde Bilgilerini Vurgula */
+div:has(> p) p:nth-last-child(-n + 2) {
+  font-weight: 700;
+  color: #1a1a1a;
+}
